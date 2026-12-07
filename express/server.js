@@ -64,6 +64,27 @@ app.use((req, res, next) => {
 
 app.use(express.json())
 
+// EA NOTE: Not expected to be graded; This part is fully AI-assisted code for functionality purposes.
+// Need this for hosting this web app on Netlify (needs "npm install serverless-http")
+let dbReadyPromise = null
+function ensureDatabase() {
+  if (!dbReadyPromise) {
+    dbReadyPromise = connectDatabase().catch((err) => {
+      dbReadyPromise = null
+      throw err
+    })
+  }
+  return dbReadyPromise
+}
+app.use(async (req, res, next) => {
+  try {
+    await ensureDatabase()
+    next()
+  } catch (err) {
+    next(err)
+  }
+})
+
 // connects to MongoDB, waits for model indexes before starting server
 async function connectDatabase() {
   if (!process.env.MONGODB_URI) {
@@ -557,24 +578,6 @@ app.use((err, req, res, next) => {
 
 // EA NOTE: Not expected to be graded; This part is fully AI-assisted code for functionality purposes.
 // Need this for hosting this web app on Netlify (needs "npm install serverless-http")
-let dbReadyPromise = null
-function ensureDatabase() {
-  if (!dbReadyPromise) {
-    dbReadyPromise = connectDatabase().catch((err) => {
-      dbReadyPromise = null
-      throw err
-    })
-  }
-  return dbReadyPromise
-}
-app.use(async (req, res, next) => {
-  try {
-    await ensureDatabase()
-    next()
-  } catch (err) {
-    next(err)
-  }
-})
 if (require.main === module) {
   ensureDatabase()
     .then(() => {
