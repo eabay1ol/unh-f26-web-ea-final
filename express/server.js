@@ -337,7 +337,7 @@ app.get('/api/history', async (req, res, next) => {
 app.post('/api/history/ui', async (req, res, next) => {
   const { label, before, after } = req.body || {}
 
-  if (!typeof label !== 'string' || !label.trim() || !isValidUiState(before) || !isValidUiState(after)) {
+  if (typeof label !== 'string' || !label.trim() || !isValidUiState(before) || !isValidUiState(after)) {
     return res.status(400).json({ error: 'Provide a label and valid UI state snapshots.' })
   }
 
