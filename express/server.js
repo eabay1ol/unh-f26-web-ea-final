@@ -555,14 +555,36 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'The server could not complete the request.' })
 })
 
-// wait for DB connection before accepting requests
-connectDatabase()
-  .then(() => {
-    app.listen(PORT, () => {
-      console.log(`Game API listening at http://localhost:${PORT}`)
+// EA NOTE: Not expected to be graded; This part is fully AI-assisted code for functionality purposes.
+// Need this for hosting this web app on Netlify (needs "npm install serverless-http")
+let dbReadyPromise = null
+function ensureDatabase() {
+  if (!dbReadyPromise) {
+    dbReadyPromise = connectDatabase().catch((err) => {
+      dbReadyPromise = null
+      throw err
     })
-  })
-  .catch((err) => {
-    console.error('The API could not connect to MongoDB.', err)
-    process.exit(1)
-  })
+  }
+  return dbReadyPromise
+}
+app.use(async (req, res, next) => {
+  try {
+    await ensureDatabase()
+    next()
+  } catch (err) {
+    next(err)
+  }
+})
+if (require.main === module) {
+  ensureDatabase()
+    .then(() => {
+      app.listen(PORT, () => {
+        console.log(`Game API listening at http://localhost:${PORT}`)
+      })
+    })
+    .catch((err) => {
+      console.error('The API could not connect to MongoDB.', err)
+      process.exit(1)
+    })
+}
+module.exports = app
