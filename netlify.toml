@@ -2,13 +2,12 @@
 # Need this for hosting this web app on Netlify (needs "npm install serverless-http")
 
 [build]
-  base = "vue"
-  command = "npm install && npm --prefix ../express install && npm run build"
-  publish = "dist"
+  command = "npm install && npm --prefix vue install && npm --prefix express install && npm --prefix vue run build"
+  publish = "vue/dist"
 
 [functions]
-  directory = "../netlify/functions"
-  external_node_modules = ["serverless-http", "express", "mongoose", "dotenv"]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
 
 [[redirects]]
   from = "/api/*"
