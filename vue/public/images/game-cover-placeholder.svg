@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" role="img" aria-labelledby="title">
+  <title id="title">Game cover placeholder</title>
+  <rect x="1" y="1" width="198" height="298" fill="#f5f5f5" stroke="#ccc" stroke-width="2"/>
+  <!-- Placeholder copy and sizing follow the requested text and font guidance. -->
+  <!-- source: user request, 2026-12-06; https://www.learnui.design/blog/mobile-desktop-website-font-size-guidelines.html -->
+  <text x="100" y="145" fill="#666" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    Game Cover Image
+  </text>
+  <text x="100" y="172" fill="#666" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    (Coming Soon)
+  </text>
+</svg>

@@ -1,2 +1,6 @@
-# Ignore node_modules folder - Different OS use different node_modules contents
+# Ignore node_modules folder - Different OS's use different node_modules contents
 *node_modules
+
+# Local environment variables and credentials
+.env
+.env.*.local

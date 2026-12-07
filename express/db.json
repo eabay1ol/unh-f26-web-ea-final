@@ -1,0 +1,211 @@
+{
+  "games": [
+    {
+      "_id": "6b0ca2030687ef8bb079924f",
+      "sku": "NSW-ZEL-001",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "coverImage": "/images/games/the-legend-of-zelda-ocarina-of-time--1-cocv5r.webp",
+      "condition": "Mint",
+      "nintendoSwitchExclusive": {
+        "isExclusive": true,
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      },
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Action",
+        "Fantasy",
+        "Third person",
+        "Single player"
+      ],
+      "releaseDate": "2026-11-04T00:00:00.000Z",
+      "rentalStatus": "Available",
+      "isCheckedOut": false,
+      "renterName": null,
+      "checkedOutAt": "2026-12-06T22:51:11.096Z",
+      "dueDate": null,
+      "returnedAt": "2026-12-06T22:51:12.062Z"
+    },
+    {
+      "_id": "6b0ca2140687ef8bb0799250",
+      "sku": "NSW-SKY-002",
+      "title": "The Elder Scrolls V: Skyrim - Anniversary Edition",
+      "coverImage": "/images/games/the-elder-scrolls-v-skyrim-anniversary-edition-coa9tq.webp",
+      "condition": "Good",
+      "nintendoSwitchExclusive": {
+        "isExclusive": false,
+        "platforms": [
+          "Nintendo Switch",
+          "Nintendo Switch 2",
+          "PC (Microsoft Windows)",
+          "PlayStation 4",
+          "PlayStation 5",
+          "Xbox One",
+          "Xbox Series X|S"
+        ]
+      },
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Action",
+        "Fantasy",
+        "Open world",
+        "First person",
+        "Third person",
+        "Single player"
+      ],
+      "releaseDate": "2021-11-10T00:00:00.000Z",
+      "rentalStatus": "Available",
+      "isCheckedOut": false,
+      "renterName": null,
+      "checkedOutAt": "2026-12-06T22:35:56.510Z",
+      "dueDate": null,
+      "returnedAt": "2026-12-06T22:35:57.056Z"
+    },
+    {
+      "_id": "6b0ca2250687ef8bb0799251",
+      "sku": "NSW-HKS-003",
+      "title": "Hollow Knight: Silksong",
+      "coverImage": "/images/games/hollow-knight-silksong-cobebu.webp",
+      "condition": "Mint",
+      "nintendoSwitchExclusive": {
+        "isExclusive": false,
+        "platforms": [
+          "Linux",
+          "Mac",
+          "Nintendo Switch",
+          "Nintendo Switch 2",
+          "PC (Microsoft Windows)",
+          "PlayStation 4",
+          "PlayStation 5",
+          "Xbox One",
+          "Xbox Series X|S"
+        ]
+      },
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie",
+        "Action",
+        "Fantasy",
+        "Side view",
+        "Single player"
+      ],
+      "releaseDate": "2025-09-03T00:00:00.000Z",
+      "rentalStatus": "Checked Out",
+      "isCheckedOut": true,
+      "renterName": "Alex Rivera",
+      "checkedOutAt": "2026-12-06T18:00:00.000Z",
+      "dueDate": "2026-12-13T18:00:00.000Z",
+      "returnedAt": null
+    },
+    {
+      "_id": "6b0ca2360687ef8bb0799252",
+      "sku": "NSW-SMO-004",
+      "title": "Super Mario Odyssey",
+      "coverImage": "/images/games/super-mario-odyssey-co1mxf.webp",
+      "condition": "Case Missing",
+      "nintendoSwitchExclusive": {
+        "isExclusive": true,
+        "platforms": [
+          "Nintendo Switch",
+          "Nintendo Switch 2"
+        ]
+      },
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Action",
+        "Fantasy",
+        "Sandbox",
+        "Open world",
+        "Third person",
+        "Single player",
+        "Co-op"
+      ],
+      "releaseDate": "2017-10-26T00:00:00.000Z",
+      "rentalStatus": "Available",
+      "isCheckedOut": false,
+      "renterName": null,
+      "checkedOutAt": "2026-12-06T22:12:46.850Z",
+      "dueDate": null,
+      "returnedAt": "2026-12-06T22:13:38.622Z"
+    },
+    {
+      "_id": "6b0ca25e0687ef8bb0799253",
+      "sku": "NSW-COD-005",
+      "title": "Call of Duty: Modern Warfare 4",
+      "coverImage": "/images/games/call-of-duty-modern-warfare-4-coc4mu.webp",
+      "condition": "Mint",
+      "nintendoSwitchExclusive": {
+        "isExclusive": false,
+        "platforms": [
+          "Nintendo Switch 2",
+          "PC (Microsoft Windows)",
+          "PlayStation 5",
+          "Xbox Series X|S"
+        ]
+      },
+      "genres": [
+        "Shooter",
+        "Action",
+        "Warfare",
+        "First person",
+        "Single player",
+        "Multiplayer",
+        "Co-op"
+      ],
+      "releaseDate": "2026-10-22T00:00:00.000Z",
+      "rentalStatus": "Overdue",
+      "isCheckedOut": true,
+      "renterName": "Jordan Lee",
+      "checkedOutAt": "2026-11-28T15:30:00.000Z",
+      "dueDate": "2026-12-05T15:30:00.000Z",
+      "returnedAt": null
+    },
+    {
+      "_id": "6b0ca26b0687ef8bb0799254",
+      "sku": "NSW-OVC-006",
+      "title": "Overcooked! 2",
+      "coverImage": "/images/games/overcooked-2-coasbb.webp",
+      "condition": "Good",
+      "nintendoSwitchExclusive": {
+        "isExclusive": false,
+        "platforms": [
+          "Linux",
+          "Mac",
+          "Nintendo Switch",
+          "Nintendo Switch 2",
+          "PC (Microsoft Windows)",
+          "PlayStation 4",
+          "Xbox One"
+        ]
+      },
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Tactical",
+        "Indie",
+        "Arcade",
+        "Action",
+        "Comedy",
+        "Kids",
+        "Party",
+        "Bird view / Isometric",
+        "Single player",
+        "Multiplayer",
+        "Co-op",
+        "Split screen"
+      ],
+      "releaseDate": "2018-08-06T00:00:00.000Z",
+      "rentalStatus": "Available",
+      "isCheckedOut": false,
+      "renterName": null,
+      "checkedOutAt": "2026-12-06T22:15:11.506Z",
+      "dueDate": null,
+      "returnedAt": "2026-12-06T22:15:12.112Z"
+    }
+  ]
+}
