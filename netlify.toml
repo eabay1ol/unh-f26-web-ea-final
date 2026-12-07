@@ -1,10 +1,14 @@
+# EA NOTE: Not expected to be graded; This part is fully AI-assisted code for functionality purposes.
+# Need this for hosting this web app on Netlify (needs "npm install serverless-http")
+
 [build]
   base = "vue"
-  command = "npm run build"
+  command = "npm install && npm --prefix ../express install && npm run build"
   publish = "dist"
 
 [functions]
   directory = "../netlify/functions"
+  external_node_modules = ["serverless-http", "express", "mongoose", "dotenv"]
 
 [[redirects]]
   from = "/api/*"
